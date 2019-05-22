@@ -1,10 +1,10 @@
-# backend 测部署
+# backend 部署
 
 
 
-1. **登录测试服务器:**
+1. **登录服务器:**
 
-   1. `ssh root@***.***.***.***`
+   1. `ssh root@***.***.***.***`  
 
 2. **创建项目目录:** 
 
@@ -51,7 +51,7 @@
                       uwsgi_pass 127.0.0.1:8589;
                       include /etc/nginx/exchange_rate_uwsgi_params;
               }
-      				location /static {
+      	      location /static {
                       alias /srv/backend/static;
               }
       
